@@ -218,7 +218,7 @@ SYSTEM_SETTINGS: dict[str, InvenTreeSettingsKeyType] = {
     },
     'INVENTREE_INSTANCE': {
         'name': _('Server Instance Name'),
-        'default': 'InvenTree',
+        'default': 'Red Inventory',
         'description': _('String descriptor for the server instance'),
         'after_save': update_instance_name,
     },
@@ -237,7 +237,7 @@ SYSTEM_SETTINGS: dict[str, InvenTreeSettingsKeyType] = {
     'INVENTREE_COMPANY_NAME': {
         'name': _('Company name'),
         'description': _('Internal company name'),
-        'default': 'My company name',
+        'default': 'Red Inventory',
     },
     'INVENTREE_BASE_URL': {
         'name': _('Base URL'),

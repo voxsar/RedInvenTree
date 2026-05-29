@@ -71,8 +71,12 @@ services:
     # InvenTree web server service
     # Uses gunicorn as the web server
     inventree-server:
-        # If you wish to specify a particular InvenTree version, do so here
-        image: inventree/inventree:${INVENTREE_TAG:-stable}
+        # Build from local source to include Red Inventory customizations
+        build:
+            context: ../..
+            dockerfile: contrib/container/Dockerfile
+            target: production
+        image: red-inventory:latest
         container_name: inventree-server
         # Only change this port if you understand the stack.
         expose:
@@ -89,8 +93,8 @@ services:
 
     # Background worker process handles long-running or periodic tasks
     inventree-worker:
-        # If you wish to specify a particular InvenTree version, do so here
-        image: inventree/inventree:${INVENTREE_TAG:-stable}
+        # Build from local source to include Red Inventory customizations
+        image: red-inventory:latest
         container_name: inventree-worker
         command: invoke worker
         depends_on:
@@ -113,7 +117,8 @@ services:
             - inventree-server
         ports:
             - ${INVENTREE_HTTP_PORT:-80}:80
-            - ${INVENTREE_HTTPS_PORT:-443}:443
+            # HTTPS handled by external nginx reverse proxy
+            # - ${INVENTREE_HTTPS_PORT:-443}:443
         env_file:
             - .env
         volumes:

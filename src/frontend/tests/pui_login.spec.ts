@@ -18,7 +18,7 @@ test('Login - Failures', async ({ page }) => {
 
   // Navigate to the 'login' page
   await navigate(page, logoutUrl);
-  await expect(page).toHaveTitle(/^InvenTree.*$/);
+  await expect(page).toHaveTitle(/^Red Inventory.*$/);
   await page.waitForURL('**/web/login');
 
   // Attempt login with invalid credentials

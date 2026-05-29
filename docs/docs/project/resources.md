@@ -7,7 +7,7 @@ The InvenTree project is grateful to receive resources from various vendors free
 Individuals and companies can also support via [GitHub sponsors](https://github.com/sponsors/inventree).
 
 ## Current Supporters
-- [DigitalOcean](https://inventree.org/digitalocean) - Cloud hosting provider, used to host the InvenTree demo instance
+- [DigitalOcean](https://theredsun.org/digitalocean) - Cloud hosting provider, used to host the InvenTree demo instance
 - [Crowdin](https://crowdin.com/) - Translation platform, used to manage the [InvenTree translations](../develop/contributing.md#translations) across backend, frontend and app
 - [SonarQube Cloud](https://sonarcloud.io/) - Code quality and security analysis, used to track the code quality of the various components
 - [Packager.io](https://packager.io/) - Linux package builder/hosting service, used to host the InvenTree debian packages

@@ -1,0 +1,2 @@
+import{cN as a,r as s,ab as e,j as i}from"./index-CYYpMFxc.js";import{E as u}from"./GenericErrorPage-CoxXdvaF.js";import{aQ as f}from"./ThemeContext-DRfVrR4c.js";function m(t){a(()=>{typeof t=="string"&&t.trim().length>0&&(document.title=t.trim())},[t])}function E(){const t=f(),[r,o]=s.useState(e._({id:"SlfejT"}));return m(r),s.useEffect(()=>{t?.statusText&&o(e._({id:"TpqeIh",values:{0:t.statusText}}))},[t]),i.jsx(u,{title:r,message:e._({id:"MVDSZK"})})}export{E as default};
+//# sourceMappingURL=ErrorPage-CECFxhoe.js.map

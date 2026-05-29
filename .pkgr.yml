@@ -1,6 +1,6 @@
 name: inventree
 description: Open Source Inventory Management System
-homepage: https://inventree.org
+homepage: https://theredsun.org
 notifications: true
 buildpack: https://github.com/matmair/null-buildpack#master
 env:

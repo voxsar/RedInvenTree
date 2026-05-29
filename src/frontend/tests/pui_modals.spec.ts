@@ -12,7 +12,7 @@ test('Modals - Admin', async ({ browser }) => {
   await page.getByLabel('open-spotlight').click();
   await page
     .getByRole('button', {
-      name: 'Server Information About this InvenTree instance'
+      name: 'Server Information About this Red Inventory instance'
     })
     .click();
   await page.getByRole('cell', { name: 'Instance Name' }).waitFor();
@@ -48,9 +48,9 @@ test('Modals - Admin', async ({ browser }) => {
   // use about
   await page.getByLabel('open-spotlight').click();
   await page
-    .getByRole('button', { name: 'About InvenTree About the InvenTree org' })
+    .getByRole('button', { name: 'About Red Inventory About the Red Inventory org' })
     .click();
-  await page.getByRole('cell', { name: 'InvenTree Version' }).click();
+  await page.getByRole('cell', { name: 'Red Inventory Version' }).click();
 });
 
 test('Spotlight - Check Actions', async ({ browser }) => {
@@ -67,7 +67,7 @@ test('Spotlight - Check Actions', async ({ browser }) => {
   await page.getByRole('textbox', { name: 'Search...' }).fill('Dashboard');
 
   await page
-    .getByRole('button', { name: 'Dashboard Go to the InvenTree dashboard' })
+    .getByRole('button', { name: 'Dashboard Go to the Red Inventory dashboard' })
     .waitFor();
 
   // User settings
@@ -89,10 +89,10 @@ test('Spotlight - No Keys', async ({ browser }) => {
   // Open Spotlight with Button
   await page.getByLabel('open-spotlight').click();
   await page
-    .getByRole('button', { name: 'Dashboard Go to the InvenTree' })
+    .getByRole('button', { name: 'Dashboard Go to the Red Inventory dashboard' })
     .click();
 
-  await page.getByText('InvenTree Demo Server - ').waitFor();
+  await page.getByText('Red Inventory Demo Server - ').waitFor();
 
   // Use navigation menu
   await page.getByLabel('open-spotlight').click();
@@ -119,7 +119,7 @@ test('Spotlight - No Keys', async ({ browser }) => {
   await page.getByLabel('open-spotlight').click();
   await page
     .getByRole('button', {
-      name: 'Server Information About this InvenTree instance'
+      name: 'Server Information About this Red Inventory instance'
     })
     .click();
   await page.getByRole('cell', { name: 'Instance Name' }).waitFor();
@@ -141,17 +141,17 @@ test('Spotlight - No Keys', async ({ browser }) => {
   // use about
   await page.getByLabel('open-spotlight').click();
   await page
-    .getByRole('button', { name: 'About InvenTree About the InvenTree org' })
+    .getByRole('button', { name: 'About Red Inventory About the Red Inventory org' })
     .click();
   await page.getByText('This information is only').waitFor();
 
-  await page.getByLabel('About InvenTree').getByRole('button').click();
+  await page.getByLabel('About Red Inventory').getByRole('button').click();
 
   // use documentation
   await page.getByLabel('open-spotlight').click();
   await page
     .getByRole('button', {
-      name: 'Documentation Visit the documentation to learn more about InvenTree'
+      name: 'Documentation Visit the documentation to learn more about Red Inventory'
     })
     .click();
   await page.waitForURL('https://docs.inventree.org/**');

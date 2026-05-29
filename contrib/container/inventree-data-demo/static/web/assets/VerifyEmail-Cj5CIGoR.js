@@ -1,0 +1,2 @@
+import{r as e,c2 as r,ab as s,j as i,O as o,dj as n,c}from"./index-CYYpMFxc.js";import{Wrapper as f}from"./Layout-AmosL0UR.js";import{a4 as l,a as m}from"./ThemeContext-DRfVrR4c.js";function x(){const{key:a}=l(),t=m();return e.useEffect(()=>{a||(r.show({title:s._({id:"Z6LIBa"}),message:s._({id:"aUBlDM"}),color:"red"}),t("/login"))},[a]),i.jsx(f,{titleText:s._({id:"wCKkSr"}),children:i.jsx(o,{type:"submit",onClick:()=>n(a,t),children:i.jsx(c,{id:"uSMfoN"})})})}export{x as default};
+//# sourceMappingURL=VerifyEmail-Cj5CIGoR.js.map

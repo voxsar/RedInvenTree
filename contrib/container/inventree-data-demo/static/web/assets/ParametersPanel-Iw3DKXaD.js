@@ -1,0 +1,2 @@
+import{j as a,ab as n,b4 as o}from"./index-CYYpMFxc.js";import{P as m}from"./ParameterTable-CLfUgHWP.js";import{an as i}from"./ThemeContext-DRfVrR4c.js";function P({model_type:e,model_id:r,hidden:s,allowEdit:t=!0}){return{name:"parameters",label:n._({id:"F18WP3"}),icon:a.jsx(i,{}),hidden:s??!1,content:e&&r?a.jsx(m,{allowEdit:t,modelType:e,modelId:r}):a.jsx(o,{})}}export{P};
+//# sourceMappingURL=ParametersPanel-Iw3DKXaD.js.map

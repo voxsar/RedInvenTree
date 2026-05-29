@@ -1,6 +1,6 @@
 ## inventree-ui
 
-User Interface (UI) elements for the [InvenTree](https://inventree.org) web interface.
+User Interface (UI) elements for the [InvenTree](https://theredsun.org) web interface.
 
 
 ### Description

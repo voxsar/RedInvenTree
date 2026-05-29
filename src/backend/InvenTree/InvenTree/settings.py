@@ -49,7 +49,7 @@ except ImportError:  # pragma: no cover
 
 checkMinPythonVersion()
 
-INVENTREE_BASE_URL = 'https://inventree.org'
+INVENTREE_BASE_URL = 'https://theredsun.org'
 INVENTREE_NEWS_URL = f'{INVENTREE_BASE_URL}/news/feed.atom'
 
 # Determine if we are running in "test" mode e.g. "manage.py test"
